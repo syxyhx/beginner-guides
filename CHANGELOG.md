@@ -2,6 +2,19 @@
 
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，按日期倒序记录。本仓库不单独维护版本号——PDF 的具体版本以 git 提交历史为准。
 
+## 2026-12-03
+
+### 新增
+
+- **新增 04 分册《GitHub 进阶指南》**（[`guides/04-github-advanced/`](guides/04-github-advanced/)，38 页，8 章 + 附录 A/B）。从 Git 内部结构（blob / tree / commit）讲起，覆盖分支与合并、reset / revert / rebase / cherry-pick、stash 与 reflog 救火、fetch 与 pull、`--force-with-lease`、GitHub Flow 与 fork + upstream、标签与版本发布、diff / blame / alias、`.gitignore` 与 `.gitattributes`、GitHub Actions 入门。示例环境 Git 2.43（macOS zsh），文末标注 CI 示例使用 `actions/checkout@v7` 与 `actions/setup-python@v7`（截至发布时两个主版本均已核实为当前最新）。
+- 分册 README 按仓库统一结构编写，含五条「最容易出事的地方」：rebase 公共分支、`reset --hard` 前不看 `git status`、用 `--force` 强推、`.gitignore` 对已跟踪文件无效、Windows 不做换行归一。
+
+### 变更
+
+- 仓库从「三份教程」扩展为「四份」，顶层 `README.md` 与 [`guides/README.md`](guides/README.md) 的索引表、阅读顺序图、处境对照表同步更新。
+- **04 编号排在最后，但阅读顺序在 01 之后**——01~03 已发布且编号不复用，故新增篇目只能取 04。两处索引均已注明「04 是 01 的续篇」。
+- `STRUCTURE.md` 的目录树补入 `04-github-advanced/`，命名规则里的示例编号由 `04-docker-basic` 顺延为 `05-docker-basic`。
+
 ## 2026-11-10
 
 ### 变更

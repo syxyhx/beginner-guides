@@ -6,7 +6,7 @@
 
 ```
 beginner-guides/
-├── README.md                     仓库门面：三份教程总览、阅读顺序、阅读约定
+├── README.md                     仓库门面：四份教程总览、阅读顺序、阅读约定
 ├── LICENSE                       MIT 许可证
 ├── CONTRIBUTING.md               贡献指南：提什么、怎么提、审核标准
 ├── CODE_OF_CONDUCT.md            行为准则
@@ -22,17 +22,20 @@ beginner-guides/
 │   │   └── config.yml            Issue 入口配置
 │   └── PULL_REQUEST_TEMPLATE.md  PR 模板
 └── guides/
-    ├── README.md                 教程总索引：三篇的页数、章节数、文件对照、勘误记录
+    ├── README.md                 教程总索引：四篇的页数、章节数、文件对照、勘误记录
     ├── 01-github-beginner/
     │   ├── README.md             分册导读：章节速览、读前准备、易踩的坑
     │   └── GitHub新手学生使用指南.pdf
     ├── 02-server-dsh/
     │   ├── README.md
-    │   ├── errata.md             本版勘误清单（dsh 命令、环境变量、版本与价格）
+    │   ├── errata.md             修订记录（2026-11-10 版改了什么）
     │   └── 服务器选购搭建与dsh接入完全手册.pdf
-    └── 03-bailian-api/
+    ├── 03-bailian-api/
+    │   ├── README.md
+    │   └── 阿里云百炼学生券与API密钥获取教程.pdf
+    └── 04-github-advanced/
         ├── README.md
-        └── 阿里云百炼学生券与API密钥获取教程.pdf
+        └── GitHub进阶指南.pdf
 ```
 
 ## 三条分层原则
@@ -54,7 +57,7 @@ guides/NN-slug/
 ```
 
 - `NN`：两位数字，从 `01` 起，**按阅读顺序递增**。编号一经分配不再复用——某篇教程删除后它的编号空着，不要用后面的编号回填。
-- `slug`：小写英文 + 连字符，2~4 个词，能看出主题。例：`01-github-beginner`、`04-docker-basic`。
+- `slug`：小写英文 + 连字符，2~4 个词，能看出主题。例：`01-github-beginner`、`05-docker-basic`。
 - 不用中文目录名——URL 会变成一长串百分号编码，不好分享。
 
 ### PDF 主文件
@@ -81,7 +84,7 @@ guides/NN-slug/
 1. 建目录 `guides/NN-slug/`。
 2. 放 PDF，放 `README.md`（照上面 8 段结构写）。
 3. 在 `guides/README.md` 的「教程总索引」表和「文件对照」表各加一行。
-4. 在顶层 `README.md` 的「三份教程」表加一行，并检查「不知道从哪篇开始」和「仓库结构」两处是否需要更新。
+4. 在顶层 `README.md` 的「四份教程」表加一行，并检查「不知道从哪篇开始」和「仓库结构」两处是否需要更新。
 5. 在 `CHANGELOG.md` 顶部加一条记录。
 6. 提 PR。
 
